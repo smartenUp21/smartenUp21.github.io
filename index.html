@@ -162,13 +162,26 @@
     
 /* ГОЛОВНИЙ ЕКРАН */
 .hero {
-  background-image:
-    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
+  min-height: 760px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 150px 0 90px;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(17,19,16,.88) 0%,
+      rgba(17,19,16,.55) 40%,
+      rgba(17,19,16,.12) 100%
+    ),
     url("https://smartenup21.github.io/5260385780352361806_121.jpg");
-  background-size: contain;
-  background-position: center;
+
+  background-size: cover;
+  background-position: center 35%;
   background-repeat: no-repeat;
-  background-color: #111;
 }
 
 .hero-content {
