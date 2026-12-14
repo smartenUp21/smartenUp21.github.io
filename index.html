@@ -251,15 +251,19 @@
       align-items: center;
     }
 
-    .portrait {
-      min-height: 560px;
-      border-radius: 28px;
-      overflow: hidden;
-      position: relative;
-      background:
-        linear-gradient(0deg, rgba(0,0,0,.45), transparent 55%),
-        url("https://smartenup21.github.io/IMG_9779.JPG") center/cover;
-    }
+   .portrait {
+  min-height: 560px;
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+  background:
+    linear-gradient(0deg, rgba(0,0,0,.45), transparent 55%),
+    url("https://smartenup21.github.io/IMG_9779.JPG");
+
+  background-size: cover;
+  background-position: center 20%;
+  background-repeat: no-repeat;
+}
 
     .portrait-tag {
       position: absolute;
