@@ -162,26 +162,13 @@
     
 /* ГОЛОВНИЙ ЕКРАН */
 .hero {
-  min-height: 760px;
-  display: flex;
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-  padding: 150px 0 90px;
-
-  background:
-    linear-gradient(
-      90deg,
-      rgba(17,19,16,.98) 0%,
-      rgba(17,19,16,.88) 35%,
-      rgba(17,19,16,.45) 65%,
-      rgba(17,19,16,.15) 100%
-    ),
+  background-image:
+    linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)),
     url("https://smartenup21.github.io/5260385780352361806_121.jpg");
-
-  background-size: cover;
-  background-position: center 35%;
+  background-size: contain;
+  background-position: center;
   background-repeat: no-repeat;
+  background-color: #111;
 }
 
 .hero-content {
@@ -641,6 +628,12 @@
 
     /* АДАПТАЦІЯ ПІД ТЕЛЕФОНИ */
 
+   @media (max-width: 560px) {
+  .hero {
+    background-size: contain;
+    background-position: center top;
+  }
+}
     .hero-copy {
     font-size: 15px;
   }
