@@ -661,30 +661,8 @@
   @media (max-width: 560px) {
     .hero .eyebrow {
   opacity: 0.35;
-
-      /* МЕНШІ ВІДСТУПИ МІЖ СЕКЦІЯМИ */
-  section {
-    padding-top: 40px;
-    padding-bottom: 40px;
   }
-
-  .section-head {
-    margin-bottom: 25px;
-  }
-
-  .intro-grid,
-  .nutrition-grid,
-  .services-grid,
-  .value-grid,
-  .pricing-grid {
-    gap: 20px;
-  }
-
-  .client-meals,
-  .meal-gallery {
-    margin-top: 35px;
-  }
-}
+    
   .hero {
   min-height: 720px;
   padding: 120px 0 60px;
@@ -864,6 +842,52 @@
   background: #c7f36b;
   color: #111310;
   transform: translateY(-3px);
+}
+    /* МОБІЛЬНА ВЕРСІЯ — КОМПАКТНІ ВІДСТУПИ */
+@media screen and (max-width: 560px) {
+
+  section {
+    padding: 35px 0 !important;
+  }
+
+  .section-head {
+    margin-bottom: 22px;
+  }
+
+  .intro-grid,
+  .nutrition-grid {
+    gap: 20px;
+  }
+
+  .services-grid,
+  .value-grid,
+  .pricing-grid {
+    gap: 14px;
+  }
+
+  .ticks {
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .service {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .value-card,
+  .price-card {
+    padding: 22px;
+  }
+
+  .service h3 {
+    margin-top: 16px;
+  }
+
+  .nutrition-list {
+    margin: 18px 0 24px;
+  }
+
 }
   </style>
 </head>
