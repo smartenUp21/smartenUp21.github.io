@@ -159,36 +159,61 @@
 
     /* ГОЛОВНИЙ ЕКРАН */
 
-    .hero {
-      min-height: 760px;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      padding: 150px 0 90px;
-      background:
-        linear-gradient(90deg, rgba(17,19,16,.98) 0%, rgba(17,19,16,.91) 42%, rgba(17,19,16,.25) 100%),
-        linear-gradient(0deg, var(--bg) 0%, transparent 30%),
-        url("https://smartenup21.github.io/5260385780352361806_121.jpg") center 42%/cover;
-    }
+    
+/* ГОЛОВНИЙ ЕКРАН */
+.hero {
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 150px 0 90px;
+  background:
+    linear-gradient(
+      90deg,
+      #111310 0%,
+      rgba(17,19,16,.96) 35%,
+      rgba(17,19,16,.35) 65%,
+      rgba(17,19,16,.10) 100%
+    ),
+    var(--bg);
+}
 
-    .hero:after {
-      content: "";
-      position: absolute;
-      width: 520px;
-      height: 520px;
-      border-radius: 50%;
-      background: rgba(199,243,107,.08);
-      filter: blur(90px);
-      right: -140px;
-      top: 100px;
-    }
+/* ФОТОГРАФІЯ ТРЕНЕРА */
+.hero:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 65%;
+  height: 100%;
+  background-image: url("https://smartenup21.github.io/5260385780352361806_121.jpg");
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: contain;
+  z-index: 0;
+  pointer-events: none;
+}
 
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 720px;
-    }
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: rgba(199,243,107,.07);
+  filter: blur(90px);
+  right: -140px;
+  top: 100px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+}
 
     .hero h1 { margin: 24px 0; }
     .hero h1 span { color: var(--accent); }
@@ -572,79 +597,122 @@
     /* АДАПТАЦІЯ ПІД ПЛАНШЕТИ */
 
     @media (max-width: 800px) {
-      .wrap { width: min(100% - 36px, var(--max)); }
-      .nav { min-height: 70px; }
-      .navlinks { display: none; }
+  .wrap {
+    width: min(100% - 36px, var(--max));
+  }
 
-      .hero {
-        min-height: 700px;
-        background-position: 58% center;
-      }
+  .nav {
+    min-height: 70px;
+  }
 
-      .hero-content { max-width: 620px; }
-      section { padding: 78px 0; }
+  .navlinks {
+    display: none;
+  }
 
-      .intro-grid,.nutrition-grid {
-        grid-template-columns: 1fr;
-        gap: 36px;
-      }
+  .hero {
+    min-height: 760px;
+    background:
+      linear-gradient(
+        90deg,
+        #111310 0%,
+        rgba(17,19,16,.85) 45%,
+        rgba(17,19,16,.15) 100%
+      );
+    background-color: var(--bg);
+  }
 
-      .portrait { min-height: 430px; }
+  .hero:before {
+    width: 65%;
+    background-position: right center;
+    background-size: contain;
+  }
 
-      .food-photo {
-        min-height: 350px;
-        order: 2;
-      }
+  .hero-content {
+    max-width: 620px;
+  }
 
-      .nutrition-copy { order: 1; }
+  section {
+    padding: 78px 0;
+  }
 
-      .cta-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-    }
+  .intro-grid,
+  .nutrition-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .portrait {
+    min-height: 430px;
+  }
+
+  .food-photo {
+    min-height: 350px;
+    order: 2;
+  }
+
+  .nutrition-copy {
+    order: 1;
+  }
+
+  .cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
 
     /* АДАПТАЦІЯ ПІД ТЕЛЕФОНИ */
 
-    @media (max-width: 560px) {
-      .wrap { width: calc(100% - 32px); }
+    .hero-copy {
+    font-size: 15px;
+  }
 
-      .hero {
-        min-height: 690px;
-        padding: 130px 0 65px;
-        background-position: 60% center;
-      }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
 
-      .hero h1 {
-        font-size: clamp(42px, 13vw, 62px);
-      }
+  .hero-actions .btn {
+    width: 100%;
+  }
 
-      .hero-copy { font-size: 15px; }
+  .hero-note {
+    margin-top: 38px;
+  }
 
-      .hero-actions {
-        flex-direction: column;
-        align-items: stretch;
-      }
+  .ticks,
+  .value-grid,
+  .services-grid,
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
 
-      .hero-actions .btn { width: 100%; }
-      .hero-note { margin-top: 38px; }
+  .value-card,
+  .service,
+  .price-card {
+    padding: 24px;
+  }
 
-      .ticks,.value-grid,.services-grid,.pricing-grid {
-        grid-template-columns: 1fr;
-      }
+  .portrait {
+    min-height: 370px;
+  }
 
-      .value-card,.service,.price-card { padding: 24px; }
-      .portrait { min-height: 370px; }
-      .food-photo { min-height: 300px; }
+  .food-photo {
+    min-height: 300px;
+  }
 
-      .footer-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
+  .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 
-      .socials { gap: 14px; }
-      h2 { font-size: 36px; }
-    }
+  .socials {
+    gap: 14px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+}
   </style>
 </head>
 
