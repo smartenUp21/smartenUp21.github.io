@@ -731,6 +731,46 @@
     
   }
 }
+    /* ГАЛЕРЕЯ ПРИКЛАДІВ РАЦІОНІВ */
+
+.meal-gallery {
+  margin-top: 70px;
+}
+
+.meal-gallery h3 {
+  font-size: 30px;
+  margin-bottom: 28px;
+}
+
+.meal-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.meal-gallery-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  transition: transform .3s ease;
+}
+
+.meal-gallery-grid img:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 800px) {
+  .meal-gallery-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .meal-gallery h3 {
+    font-size: 25px;
+  }
+}
   </style>
 </head>
 
@@ -992,8 +1032,27 @@
             Обговорити харчування ↗
           </a>
         </div>
-
       </div>
+      <div class="wrap meal-gallery">
+
+  <span class="eyebrow">Мої роботи</span>
+
+  <h3>Приклади раціонів</h3>
+
+  <div class="meal-gallery-grid">
+
+    <img src="IMG_9783.JPG"
+         alt="Приклад денного раціону 1">
+
+    <img src="IMG_9784.JPG"
+         alt="Приклад денного раціону 2">
+
+    <img src="IMG_9785.JPG"
+         alt="Приклад денного раціону 3">
+
+  </div>
+
+</div>
     </section>
 
     <!-- ЦІНИ -->
