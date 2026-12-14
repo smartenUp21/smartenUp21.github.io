@@ -794,7 +794,48 @@
   </div>
 
 </div>
+/* РЕАЛЬНІ РАЦІОНИ КЛІЄНТІВ */
 
+.client-meals {
+  margin-top: 70px;
+  padding-bottom: 30px;
+}
+
+.client-meals h3 {
+  font-size: 30px;
+  margin: 18px 0 28px;
+  max-width: 750px;
+}
+
+.client-meals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.client-meals-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .client-meals {
+    margin-top: 50px;
+  }
+
+  .client-meals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .client-meals h3 {
+    font-size: 23px;
+  }
+}
   </style>
 </head>
 
@@ -1075,8 +1116,36 @@
          alt="Приклад денного раціону 3">
 
   </div>
+<!-- РЕАЛЬНІ РАЦІОНИ КЛІЄНТІВ -->
+
+<div class="wrap client-meals">
+
+  <span class="eyebrow">Результат у реальному житті</span>
+
+  <h3>
+    А тепер — реальні приклади раціонів
+    <span class="accent">клієнтів, які худнуть</span>
+  </h3>
+
+  <div class="client-meals-grid">
+
+    <img src="images/client-1.jpg"
+         alt="Раціон клієнта 1">
+
+    <img src="images/client-2.jpg"
+         alt="Раціон клієнта 2">
+
+    <img src="images/client-3.jpg"
+         alt="Раціон клієнта 3">
+
+    <img src="images/client-4.jpg"
+         alt="Раціон клієнта 4">
+
+  </div>
 
 </div>
+
+    
     </section>
 
     <!-- ЦІНИ -->
